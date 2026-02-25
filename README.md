@@ -1,59 +1,104 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Monitoring UNCP — Infrastructure Setup
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## 📌 Project Overview
+Monitoring UNCP merupakan proyek aplikasi berbasis Laravel yang dikembangkan secara kolaboratif untuk kebutuhan monitoring layanan.
 
-## About Laravel
+Project ini dikerjakan oleh tim dengan pembagian tanggung jawab sebagai berikut:
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+- Fullstack Team → Backend & Frontend Development
+- Infrastructure & Runtime Environment → Ibnu Alwan Maulana
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Repository ini merepresentasikan implementasi environment server, container runtime, dan automation dasar menggunakan Docker serta CI/CD pipeline.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## 🧑‍💻 My Role — Infrastructure & Container Environment
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+Pada project ini saya bertanggung jawab pada sisi **infrastructure preparation dan application runtime**, meliputi:
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### ✅ VPS Environment Setup
+- Setup dan konfigurasi VPS Linux
+- Persiapan environment server untuk menjalankan aplikasi
+- Konfigurasi networking dasar
 
-## Laravel Sponsors
+### ✅ Containerization
+- Menjalankan aplikasi menggunakan Docker
+- Container runtime management
+- Service isolation menggunakan container
+- Persistent data handling
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### ✅ Database Runtime
+- Menjalankan service MySQL dalam container
+- Integrasi service database dengan aplikasi Laravel
 
-### Premium Partners
+### ✅ CI/CD Basic Implementation
+- Implementasi pipeline dasar menggunakan GitHub Actions
+- Automasi proses build dan update service
+- Workflow sederhana untuk menjalankan aplikasi pada server
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### ✅ Service Operation
+- Menjalankan dan memastikan container berjalan stabil
+- Validasi service availability
+- Troubleshooting runtime issue
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🏗️ System Architecture
 
-## Code of Conduct
+User
+ ↓
+Reverse Proxy
+ ↓
+Laravel Application (Docker Container)
+ ↓
+MySQL Container
+ ↓
+HTTP Availability Monitoring
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+---
 
-## Security Vulnerabilities
+## 🧰 Technology Stack
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Infrastructure
+- Linux VPS
+- Docker
 
-## License
+### Application Stack
+- Laravel
+- MySQL
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### Automation
+- GitHub Actions (Basic CI/CD)
+
+### Monitoring
+- HTTP Probe (Status 200 Check)
+
+---
+
+## 🚀 Infrastructure Workflow
+
+1. VPS preparation
+2. Container runtime setup
+3. Application container execution
+4. Database container setup
+5. CI/CD workflow execution
+6. Service validation
+
+---
+
+## 📚 Learning Outcomes
+Melalui project ini saya memperoleh pengalaman dalam:
+
+- Managing application runtime using Docker
+- Preparing production-like VPS environment
+- Basic CI/CD automation
+- Container-based service operation
+- Infrastructure troubleshooting
+
+---
+
+## 👨‍💻 Infrastructure Engineer
+**Ibnu Alwan Maulana**
+
+GitHub: https://github.com/WannSkyy  
+LinkedIn: (add later)
